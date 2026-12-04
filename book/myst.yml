@@ -1,0 +1,35 @@
+version: 1
+project:
+  title: "Tiền xử lý dữ liệu: Adult Census Income và IMDB Movie Reviews"
+  description: Đồ án môn Tiền xử lý dữ liệu, gồm phần dữ liệu bảng (Adult) và phần dữ liệu văn bản (IMDB).
+  authors:
+    - name: Võ Duy Lộc
+      affiliations:
+        - "MSSV 24127441"
+  github: https://github.com/TheBrilliantCoder/preprocessing-project
+  # Build dùng output đã lưu trong notebook, không chạy lại notebook.
+  exclude:
+    - _build/**
+    - __pycache__/**
+    - "*.py"
+  toc:
+    - file: index.md
+    - title: "Phần (a): Dữ liệu bảng — Adult"
+      children:
+        - file: 01_EDA_tabular.ipynb
+        - file: 02_preprocessing_tabular.ipynb
+        - file: 03_encoding_selection_tabular.ipynb
+    - title: "Phần (b): Dữ liệu văn bản — IMDB"
+      children:
+        - file: 04_EDA_text.ipynb
+        - file: 05_preprocessing_text.ipynb
+        - file: 06_vectorization_text.ipynb
+        - file: 07_sentence_transformer_text.ipynb
+    - title: "Báo cáo"
+      children:
+        - file: report.md
+site:
+  template: book-theme
+  title: Tiền xử lý dữ liệu
+  options:
+    folders: true
